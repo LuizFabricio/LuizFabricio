@@ -64,4 +64,3 @@ Atualmente estou evoluindo em:
 
 - 🔗 LinkedIn: https://www.linkedin.com/in/luiz-fabricio-b00bba188  
 - 📧 Email: faabriciosouzaa@gmail.com  
-- 📱 WhatsApp: https://wa.me/5591982630677  
